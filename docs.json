@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Dayneat Help Center",
+  "name": "Centrum pomocy Dayneat",
   "colors": {
     "primary": "#16A34A",
     "light": "#07C983",
@@ -9,46 +9,113 @@
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
+    "languages": [
       {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
+        "language": "pl",
+        "groups": [
+          {
+            "group": "Pierwsze kroki",
+            "icon": "rocket",
+            "pages": [
+              "index",
+              "pierwsze-kroki/skonfiguruj",
+              "pierwsze-kroki/jak-zapisujemy-sesje"
+            ]
+          },
+          {
+            "group": "Nagrywanie",
+            "icon": "microphone",
+            "pages": [
+              "nagrywanie/nagraj-spotkanie",
+              "nagrywanie/pasek-nagrywania",
+              "nagrywanie/mikrofon-i-dzwiek-systemowy",
+              "nagrywanie/gdzie-trzymac-audio"
+            ]
+          },
+          {
+            "group": "Nagrania",
+            "icon": "folder-open",
+            "pages": [
+              "nagrania/otworz-nagranie",
+              "nagrania/edytuj-transkrypcje",
+              "nagrania/wygeneruj-podsumowanie",
+              "nagrania/odtworz-audio",
+              "nagrania/powiaz-ze-spotkaniem",
+              "nagrania/usun-nagranie"
+            ]
+          },
+          {
+            "group": "Kalendarz",
+            "icon": "calendar",
+            "pages": [
+              "kalendarz/polacz",
+              "kalendarz/dzisiaj",
+              "kalendarz/utworz-spotkanie",
+              "kalendarz/powiadomienia"
+            ]
+          },
+          {
+            "group": "Osoby",
+            "icon": "users",
+            "pages": [
+              "osoby/dodaj-osobe",
+              "osoby/import-z-kalendarza",
+              "osoby/preparation",
+              "osoby/person-fields"
+            ]
+          },
+          {
+            "group": "Notatki i zadania",
+            "icon": "list-check",
+            "pages": [
+              "notatki-i-zadania/napisz-notatke",
+              "notatki-i-zadania/zarzadzaj-zadaniami",
+              "notatki-i-zadania/dodaj-zadania-z-nagrania"
+            ]
+          },
+          {
+            "group": "Szablony",
+            "icon": "file-lines",
+            "pages": [
+              "szablony/wybierz-szablon",
+              "szablony/utworz-szablon"
+            ]
+          },
+          {
+            "group": "Konto",
+            "icon": "user",
+            "pages": [
+              "konto/profil",
+              "konto/godziny-nagran",
+              "konto/co-nowego"
+            ]
+          },
+          {
+            "group": "Prywatność",
+            "icon": "shield",
+            "pages": [
+              "prywatnosc/co-zapisujemy",
+              "prywatnosc/jak-dlugo-trzymamy-nagrania"
+            ]
+          },
+          {
+            "group": "Rozwiąż problem",
+            "icon": "wrench",
+            "pages": [
+              "rozwiaz-problem/aplikacja-na-maca",
+              "rozwiaz-problem/brak-transkrypcji",
+              "rozwiaz-problem/podsumowanie-sie-nie-wygenerowalo",
+              "rozwiaz-problem/kalendarz-sie-nie-aktualizuje",
+              "rozwiaz-problem/logowanie-nie-otwiera-aplikacji"
+            ]
+          }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
     "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
   },
   "contextual": {
     "options": [
@@ -62,14 +129,22 @@
       "vscode"
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
-  },
   "fonts": {
     "family": "Geist"
-  }
+  },
+  "seo": {
+    "metatags": {
+      "og:locale": "pl_PL"
+    }
+  },
+  "search": {
+    "prompt": "Szukaj..."
+  },
+  "redirects": [
+    {
+      "source": "/quickstart",
+      "destination": "/pierwsze-kroki/skonfiguruj",
+      "permanent": true
+    }
+  ]
 }

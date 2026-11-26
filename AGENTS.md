@@ -25,10 +25,12 @@
 
 {/* Add any project-specific style rules below */}
 
+- Write help center pages in Polish, using the informal "ty" form
 - Use active voice and second person ("you")
 - Keep sentences concise — one idea per sentence
 - Use sentence case for headings
-- Bold for UI elements: Click **Settings**
+- Bold for UI elements: Kliknij **Ustawienia**
+- Use the Polish label from Dayneat `messages/pl.json`
 - Code formatting for file names, commands, paths, and code references
 
 ## Content boundaries
